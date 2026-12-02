@@ -1,0 +1,7 @@
+{
+  "options": [
+    "max-age=60",
+    "no-store"
+  ],
+  "chosen": "max-age=60"
+}
